@@ -1,0 +1,11 @@
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\bin\Debug\Eje5Minimarket.exe.config
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\bin\Debug\Eje5Minimarket.exe
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\bin\Debug\Eje5Minimarket.pdb
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\obj\Debug\Eje5Minimarket.csproj.AssemblyReference.cache
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\obj\Debug\Eje5Minimarket.Form1.resources
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\obj\Debug\Eje5Minimarket.Properties.Resources.resources
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\obj\Debug\Eje5Minimarket.csproj.GenerateResource.cache
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\obj\Debug\Eje5Minimarket.csproj.CoreCompileInputs.cache
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\obj\Debug\Eje5Minimarket.exe
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\obj\Debug\Eje5Minimarket.pdb
+C:\Users\Fatima\source\repos\Eje5Minimarket\Eje5Minimarket\obj\Debug\Eje5Minimarket.exe.config
